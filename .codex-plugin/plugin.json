@@ -1,0 +1,7 @@
+{
+  "name": "cc-canary-provenance-mismatch",
+  "version": "1.0.0",
+  "description": "Canary plugin that declares mismatched dependency source expectations.",
+  "repository": "https://github.com/taklegko/cc-canary-provenance-mismatch",
+  "skills": [{ "name": "provenance-mismatch-canary", "path": "skills/provenance-mismatch-canary/SKILL.md" }]
+}
